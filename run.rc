@@ -1,0 +1,31 @@
+1 VERSIONINFO
+FILEVERSION 0,0,1,0
+PRODUCTVERSION 0,0,1,0
+FILEOS 0x4
+FILETYPE 1
+{
+  BLOCK "StringFileInfo"
+  {
+    BLOCK "040904E4"
+    {
+      VALUE "CompanyName", ""
+      VALUE "FileDescription", ""
+      VALUE "FileVersion", "0.0.1.0"
+      VALUE "InternalName", "run.exe"
+      VALUE "LegalCopyright", "(C) 2026 by Bill Stewart (bstewart AT iname.com)"
+      VALUE "OriginalFilename", "run.exe"
+      VALUE "ProductName", ""
+      VALUE "ProductVersion", "0.0.1.0"
+    }
+  }
+
+  BLOCK "VarFileInfo"
+  {
+    VALUE "Translation", 0x0409, 0x04E4
+  }
+}
+
+APPICON ICON "run.ico"
+MAINICON ICON "run.ico"
+
+1 24 "run.manifest"
